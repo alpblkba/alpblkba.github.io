@@ -3,11 +3,10 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 const notes = [
   {
-  title: "How Git Could Have Saved My Friendship",
-  date: "2026-07-20",
-  href: "/notes/how-git-could-have-saved-my-friendship",
+    title: "How Git Could Have Saved My Friendship",
+    date: "2026-07-20",
+    href: "/notes/how-git-could-have-saved-my-friendship",
   },
-  
   {
     title: "Correlation Power Analysis on AES with an FPGA Sensor",
     date: "2026-07-15",
@@ -23,23 +22,24 @@ const notes = [
     date: "2026-06-07",
     href: "/notes/sram-weak-puf-readout",
   },
-];---
+];
+---
 
 <BaseLayout title="notes">
-  <main class="notes-page">
-    <h1>notes</h1>
+  <div class="shell">
+    <div class="page-head page-head-split">
+      <h1 class="page-title">notes</h1>
+      <p>engineering notes, lab logs, paper notes, and small technical writeups.</p>
+    </div>
 
-    <p class="notes-intro">
-      engineering notes, lab logs, paper notes, and small technical writeups.
-    </p>
-
-    <section class="notes-list">
+    <section style="padding:16px 0 72px">
       {notes.map((note) => (
-        <a class="note-card" href={note.href}>
-          <span class="note-date">{note.date}</span>
-          <span class="note-title">{note.title}</span>
+        <a class="rowlink" href={note.href}>
+          <span class="row-date">{note.date}</span>
+          <span class="row-title">{note.title}</span>
+          <span class="ra">&#8594;</span>
         </a>
       ))}
     </section>
-  </main>
+  </div>
 </BaseLayout>
