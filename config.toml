@@ -40,7 +40,7 @@ interests = [
 about = [
   "I come from systems and operations: networks, security, DevOps, and infrastructure-flavored engineering. That background made me interested in real systems, failure modes, performance bottlenecks, and the beautiful moment where abstractions stop being polite.",
   "Over time, the rabbit hole pulled me closer to the machine: low-level behavior, memory, hardware-aware software, embedded systems, and computer architecture. I decided to go back to school as a masters student.",
-  "These days, I am mostly interested in the boundary between software and hardware: RISC-V, memory systems, FPGA-based prototyping, accelerators, hardware/software co-design, and hardware security.",
+  "These days, I am mostly interested in the boundary between software and hardware, and especially in where it fails: hardware and microarchitectural security, DRAM disturbance effects such as Rowhammer, side-channel and fault analysis, memory systems, RISC-V, accelerators, and hardware/software co-design.",
   "I am currently an M.Sc. computer science student at Karlsruhe Institute of Technology (KIT). Until September 2026 I worked as a student assistant at the Chair of Embedded Systems on HLS implementations and hardware accelerators for embedded processors.",
 ]
 
@@ -80,12 +80,13 @@ external = true
 label = "rss"
 href = "/rss.xml"
 
-# Last on purpose: site.css right-aligns the final nav entry. The platform is
-# its own application on its own subdomain, not a page of this site.
-[[extra.nav]]
-label = "opportunities"
-href = "https://opportunities.alpblkba.dev/"
-external = true
+# Hidden until the platform is live. Last on purpose: site.css right-aligns the
+# final nav entry. The platform is its own application on its own subdomain, not
+# a page of this site.
+# [[extra.nav]]
+# label = "opportunities"
+# href = "https://opportunities.alpblkba.dev/"
+# external = true
 
 [[extra.contact]]
 k = "email"
@@ -121,7 +122,7 @@ text = "M.Sc. Computer Science, KIT — since Oct 2025"
 
 [[extra.facts]]
 label = "before"
-text = "5+ years in Linux systems, infra and software development"
+text = "~3 years full-time at Nokia and Ericsson, plus 2 years of internships and part-time roles"
 
 [[extra.facts]]
 label = "focus"
@@ -136,14 +137,14 @@ title = "computer architecture / hardware / embedded"
   kicker = "verilog, accelerator"
   name = "rv32i-mla"
   tags = ["verilog", "riscv", "ISA", "hardware-accelerator"]
-  body = "RV32I based 3 cycle pipelined CPU and accelerator experiments on PYNQ-Z2, written in Verilog. Focused on simple processor design, memory-mapped interfaces, and hardware/software integration."
+  body = "5-stage pipelined RV32I core in Verilog on PYNQ-Z2, replacing an earlier 3-stage multicycle core that ran a subset of the ISA. Focused on processor design, memory-mapped interfaces over AXI/BRAM, and hardware/software integration. An int8 4x4 MAC accelerator is the next step."
   href = "https://github.com/alpblkba/rv32i-mla"
 
   [[extra.project_groups.items]]
-  kicker = "verilog · hardare-security"
+  kicker = "verilog · hardware-security"
   name = "hardware-security"
   tags = ["verilog", "PUF", "hardware-security"]
-  body = "FPGA-based hardware security experiments, Weak PUF readout from SRAM, AES-128 bit implementation, CPA and DFA on AES, mostly written in Verilog."
+  body = "FPGA-based hardware security experiments, Weak PUF readout from SRAM, AES-128 in CTR mode, CPA and DFA on AES, mostly written in Verilog."
   href = "https://github.com/alpblkba/hardware-security"
 
   [[extra.project_groups.items]]
@@ -196,10 +197,10 @@ title = "software / systems utilities"
 # ── cv ────────────────────────────────────────────────────────────────
 [extra.cv]
 lead = "M.Sc. Computer Science student at Karlsruhe Institute of Technology (KIT), focused on hardware-aware systems software, embedded systems, FPGA/HLS workflows, low-level debugging, and reliable infrastructure."
-profile = "Systems-oriented engineer with 5+ years of professional experience in Linux-based systems, network automation, DevOps, distributed telecom infrastructure, and production debugging. Current technical direction: computer architecture, embedded systems, FPGA/RTL, RISC-V, hardware security, accelerators, and hardware/software co-design."
-languages = "Turkish native · English C1/professional fluency · German A2"
+profile = "Systems-oriented engineer with about three years of full-time industry experience at Nokia and Ericsson on Linux-based telecom infrastructure and automation, plus two years of internships and part-time roles at Huawei, PwC and Turkcell. Current technical direction: computer architecture, embedded systems, FPGA/RTL, RISC-V, hardware security, accelerators, and hardware/software co-design."
+languages = "Turkish native · English C1, daily working language · German A2, working toward B1"
 skills = [
-  ["programming", "C, C++, Python, Go, Bash, Verilog, SystemVerilog basics, Rust basics"],
+  ["programming", "C, C++, Python, Rust, Go, Bash, Verilog, SystemVerilog"],
   ["low-level / hardware", "FPGA, RTL design, HLS, RISC-V, accelerators, embedded C, STM32, UART, SoC concepts"],
   ["systems", "Linux, Docker, Kubernetes, CMake, Make, GDB, Git, Ansible, CI/CD, automation, observability/debug workflows"],
   ["networking", "TCP/IP, BGP, OSPF, IS-IS, MPLS, routing platforms, distributed telecom infrastructure"],
@@ -222,7 +223,7 @@ org = "Nokia"
 when = "Dec 2023 – Sep 2025"
 where = "Istanbul, Turkey"
 bullets = [
-  "Built Python network/systems automation for configuration, validation, and integration workflows on carrier-grade routing platforms.",
+  "Built Python and Go automation for configuration, validation, and integration workflows on carrier-grade routing platforms.",
   "Supported large-scale network migrations across Nokia 7705, IXR 7250, and SR 7750 platforms in EMEA/APAC deployments.",
   "Debugged Linux, Kubernetes, TCP/IP, BGP, OSPF, IS-IS, MPLS, automation, and distributed deployment issues.",
 ]
@@ -248,7 +249,7 @@ bullets = [
 ]
 
 [[extra.cv.experience]]
-role = "Cyber Security Intern"
+role = "Cyber Security Consultant Intern"
 org = "PwC"
 when = "Oct 2021 – Jun 2022"
 where = "Istanbul, Turkey"
@@ -259,7 +260,7 @@ bullets = [
 [[extra.cv.experience]]
 role = "Network Security Engineer, Part-Time"
 org = "Turkcell"
-when = "Jul 2020 – Oct 2021"
+when = "Jun 2020 – Oct 2021"
 where = "Istanbul, Turkey"
 bullets = [
   "Supported firewall, load balancer, WAN/LAN, VPN, routing, and network security troubleshooting in production environments.",
@@ -272,7 +273,7 @@ when = "Oct 2025 – Present"
 where = "Karlsruhe, Germany"
 bullets = [
   "Focus: computer architecture, embedded systems, low-level systems, hardware/software co-design, security, and reliability.",
-  "Selected relevant coursework: Embedded Systems I/II, FPGA Programming Lab, Hardware-Efficient AI, Low Power Design, Practical Introduction to Hardware Security, Internet of Everything, IoT Lab.",
+  "Selected relevant coursework: Embedded Systems I/II, FPGA Programming Lab, Practical Introduction to Hardware Security, Reliable Computing, Hardware-Efficient AI, Low Power Design Lab, Internet of Everything, IoT Lab.",
 ]
 
 [[extra.cv.education]]
@@ -295,8 +296,9 @@ bullets = [
 [[extra.cv.projects]]
 role = "rv32i-mla — RISC-V / ML Accelerator Playground"
 bullets = [
-  "Built a compact hardware/software co-design playground around a custom RV32I-subset processor and a fixed-function 4x4 int8 matrix multiplication accelerator.",
-  "Worked across Verilog RTL, FPGA integration, Python board bring-up, and C-side runtime interaction.",
+  "Building a 5-stage pipelined RISC-V core in Verilog implementing the full RV32I base ISA, replacing an earlier hand-written 3-stage multicycle core that ran a small RV32I subset on a PYNQ-Z2.",
+  "Shared a dual-port BRAM between the core and the Zynq ARM processing system through an AXI BRAM controller, with a C11 driver staging program images and reading results back over /dev/mem and mmap, validated on hardware with assembly micro-tests.",
+  "Next step: an int8 4x4 MAC accelerator for quantized TinyML inference, integrated into the pipeline.",
 ]
 
 [[extra.cv.projects]]

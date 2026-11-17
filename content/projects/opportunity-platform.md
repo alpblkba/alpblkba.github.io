@@ -9,9 +9,8 @@ source = "https://github.com/alpblkba/opportunity-platform"
 +++
 
 A self-hosted system for finding, evaluating and tracking professional and
-academic opportunities. It lives at
-[opportunities.alpblkba.dev](https://opportunities.alpblkba.dev/), which serves
-its own landing page and asks who you are before it shows you anything.
+academic opportunities. It serves its own landing page and asks who you are
+before it shows you anything.
 
 ## why
 
