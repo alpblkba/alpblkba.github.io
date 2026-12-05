@@ -3,7 +3,7 @@
 {% block content %}
 {% set notes = get_section(path="notes/_index.md") %}
 {% <ui.section title="Selected Work"> %}
-    {% for p in config.extra.project_groups[0].items %}{{<ui.project_row kicker={p.kicker} name={p.name} tags={p.tags} text={p.body} href={p.href} />}}
+    {% for p in config.extra.project_groups[0].items %}{% if loop.index <= 4 %}{{<ui.project_row kicker={p.kicker} name={p.name} tags={p.tags} text={p.body} href={p.href} external={p.external | default(value=true)} />}}{% endif %}
     {% endfor %}
     <p><a href="/projects">all projects</a></p>
 {% </ui.section> %}

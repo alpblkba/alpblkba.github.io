@@ -134,11 +134,33 @@ num = "01"
 title = "computer architecture / hardware / embedded"
 
   [[extra.project_groups.items]]
+  kicker = "stm32u585 · threadx · sram contention"
+  name = "Laxity"
+  tags = ["memory contention", "DMA", "embedded inference", "C"]
+  body = "Instrument on a Cortex-M33 that measures inference latency under shared-SRAM interference. With DMA traffic on the bank holding the activation arena and the inference stack, median latency rose by 9.6 to 9.7% (about 31,000 cycles), while placement alone moved it by at most 31 cycles. Relocating the arena recovered about half of the penalty; the rest tracked stack placement."
+  href = "/notes/activation-placement-under-sram-contention-laxity/"
+  external = false
+
+  [[extra.project_groups.items]]
   kicker = "verilog, accelerator"
   name = "rv32i-mla"
   tags = ["verilog", "riscv", "ISA", "hardware-accelerator"]
   body = "5-stage pipelined RV32I core in Verilog on PYNQ-Z2, replacing an earlier 3-stage multicycle core that ran a subset of the ISA. Focused on processor design, memory-mapped interfaces over AXI/BRAM, and hardware/software integration. An int8 4x4 MAC accelerator is the next step."
   href = "https://github.com/alpblkba/rv32i-mla"
+
+  [[extra.project_groups.items]]
+  kicker = "ramulator2 · dram · rowhammer"
+  name = "DRAMdpnd"
+  tags = ["DRAM", "RowHammer", "Ramulator2", "evaluation"]
+  body = "Experimental workbench for architectural dependability of DRAM systems. Integrates the original Ramulator2 artifacts of When Mitigations Backfire (ISCA 2025), QPRAC (HPCA 2025) and Chronus (HPCA 2025) next to upstream Ramulator 2.1, with native trace ingestion, run-evidence capture, measurement validation and command-level analysis across four simulator backends, without modifying their implementations."
+  href = "https://github.com/alpblkba/DRAMdpnd"
+
+  [[extra.project_groups.items]]
+  kicker = "c11 · zephyr · fault tolerance"
+  name = "EPOCH"
+  tags = ["IPC", "crash recovery", "fault injection", "C11"]
+  body = "Reset-aware host to controller IPC protocol with session-scoped requests, retained transaction records and explicit recovery semantics for non-idempotent operations. Portable C11 core and a Zephyr testbed on STM32U585, evaluated with 500 journal-backed hardware reset trials, power-loss experiments and an independent verdict checker."
+  href = "https://github.com/alpblkba/epoch"
 
   [[extra.project_groups.items]]
   kicker = "verilog · hardware-security"
