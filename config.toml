@@ -77,6 +77,11 @@ href = "https://github.com/alpblkba"
 external = true
 
 [[extra.nav]]
+label = "codeberg"
+href = "https://codeberg.org/alpblkba"
+external = true
+
+[[extra.nav]]
 label = "rss"
 href = "/rss.xml"
 
